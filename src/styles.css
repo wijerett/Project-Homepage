@@ -1,0 +1,60 @@
+
+
+@font-face {
+    font-family: "sand";
+    src: url(./Quicksand-Bold.woff2) format("woff2"),
+        url(./Quicksand-Bold.woff) format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "source";
+    src: url(./SourceCodePro-Black.woff2) format("woff2"),
+        url(./SourceCodePro-Black.woff) format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+body {
+    background-color: navajowhite;
+}
+
+.odinImage {
+    height: auto;
+    width: 400px;
+}
+
+i {
+    font-size: 240%;
+}
+
+p {
+    font-family: sand;
+    font-size: 30px;
+}
+
+.header {
+    display: flex;
+    gap: 30px;
+    background-image: url("./odin.png");
+}
+
+.photo-box {
+    align-self: flex-end;
+    
+}
+
+.project {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+}
+
+.meat {
+    display: flex;
+    flex-wrap: wrap;
+}
