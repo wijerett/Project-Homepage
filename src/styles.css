@@ -21,32 +21,49 @@
 
 body {
     background-color: navajowhite;
-}
-
-.odinImage {
-    height: auto;
-    width: 400px;
-}
-
-i {
-    font-size: 240%;
-}
-
-p {
-    font-family: sand;
-    font-size: 30px;
+    display: grid;
+    gap: 25px;
 }
 
 .header {
-    display: flex;
-    gap: 30px;
-    background-image: url("./odin.png");
+    width: 75vw;
+    height: 350px;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 25px;
+    justify-content: center;
+    align-content: space-between;
+    margin: 50px;
+    padding: 20px;
 }
 
 .photo-box {
-    align-self: flex-end;
-    
+    display: flex;
+    width: 450px;
+    height: 400px;
+    background-image: url("./snow.jpg");
+    background-size: cover;
+    border-radius: 10%;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: flex-end;
+    font-family: sand;
+    font-size: 240%;
+    transform: translate(50px, 30px);
+    position: relative;
+    z-index: 10;
 }
+
+.header-desc {
+    width: 300px;
+    height: 250px;
+    padding: 45px;
+    background-color: white;
+    margin-top: 80px;
+    margin-right: 20px;
+    border-radius: 10%;
+}
+
 
 .project {
     width: 200px;
@@ -56,5 +73,12 @@ p {
 
 .meat {
     display: flex;
+    flex-direction: column;
+    
+}
+
+.project-block {
+    display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
 }
